@@ -44,7 +44,7 @@ onUnmounted(() => {
 	<div
 		v-show="scrollPosition > maxHeight"
 		:style="{ background: progressWrapperBackground }"
-		class="fixed right-5 bottom-3 grid h-12 w-12 cursor-pointer place-items-center rounded-full opacity-70 duration-300 ease-in hover:opacity-100 dark:opacity-50 dark:hover:opacity-50"
+		class="fixed right-5 bottom-3 grid h-12 w-12 cursor-pointer place-items-center rounded-full opacity-70 transition-opacity duration-300 ease-in hover:opacity-100 dark:opacity-50"
 		@click="scrollToTop"
 	>
 		<span

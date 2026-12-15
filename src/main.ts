@@ -5,7 +5,6 @@ import { configure } from "vue-gtag";
 import App from "./App.vue";
 
 import "./assets/css/index.css";
-import "./style.css";
 
 configure({
 	appName: "EVT",

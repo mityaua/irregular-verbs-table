@@ -29,13 +29,13 @@ const segments = computed<ISearchSegment[]>(() => splitIntoSegments(displayText.
 				:aria-label="ariaLabel"
 				:title="linkTitle"
 				:href="reversoUrl"
-				class="text-base text-gray-600 duration-300 ease-in dark:text-gray-400"
+				class="text-base text-gray-600 transition-colors duration-300 ease-in dark:text-gray-400"
 			>
 				<span>
 					<template v-for="(segment, index) in segments" :key="index">
 						<mark
 							v-if="segment.isMatch"
-							class="rounded bg-yellow-200 px-0.5 text-gray-900 dark:bg-yellow-500/30 dark:text-white"
+							class="rounded-sm bg-yellow-200 px-0.5 text-gray-900 dark:bg-yellow-500/30 dark:text-white"
 						>
 							{{ segment.text }}
 						</mark>

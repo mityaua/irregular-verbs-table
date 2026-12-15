@@ -48,7 +48,7 @@ const onSort = (columnName: string): void => {
 			<!-- Table caption -->
 
 			<caption
-				class="sticky top-0 z-20 bg-blue-100 p-2 text-center text-lg font-semibold text-gray-900 transition-all duration-300 md:rounded-t-md dark:border dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400"
+				class="sticky top-0 z-20 bg-blue-100 p-2 text-center text-lg font-semibold text-gray-900 transition-colors duration-300 md:rounded-t-md dark:border dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400"
 			>
 				<!-- Title and Results -->
 				<div class="relative flex w-full items-center justify-center">

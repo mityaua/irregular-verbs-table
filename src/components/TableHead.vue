@@ -50,7 +50,7 @@ const onColumnClick = (): void => {
 
 			<div
 				:title="isActiveColumn ? (isDescending ? 'Descending' : 'Ascending') : `Sort by ${visibleColumnName}`"
-				class="flex items-center transition-transform duration-300"
+				class="flex items-center"
 			>
 				<component
 					:is="isActiveColumn ? (isDescending ? DownArrow : UpArrow) : SortIcon"

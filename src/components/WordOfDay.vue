@@ -94,7 +94,7 @@ useDismissable({
 			aria-haspopup="dialog"
 			:aria-expanded="isOpen"
 			aria-label="Word of the day"
-			class="group relative cursor-pointer rounded p-1 text-gray-500 transition-all duration-300 hover:bg-gray-100 focus:ring-2 focus:ring-blue-500/40 focus:outline-none dark:text-gray-400 dark:hover:bg-gray-700"
+			class="group relative cursor-pointer rounded-sm p-1 text-gray-500 transition-colors duration-300 hover:bg-gray-100 focus:ring-2 focus:ring-blue-500/40 focus:outline-hidden dark:text-gray-400 dark:hover:bg-gray-700"
 			@click="toggle"
 		>
 			<LightBulbIcon aria-hidden="true" class="size-4" :class="{ 'lamp-blink': !isSeenToday }" />
@@ -129,7 +129,7 @@ useDismissable({
 						type="button"
 						aria-label="Close word of the day"
 						title="Close"
-						class="cursor-pointer rounded p-1 text-gray-400 transition-all duration-300 hover:bg-gray-100 hover:text-gray-600 focus:ring-2 focus:ring-blue-500/40 focus:outline-none dark:text-gray-500 dark:hover:bg-gray-700 dark:hover:text-gray-300"
+						class="cursor-pointer rounded-sm p-1 text-gray-400 transition-colors duration-300 hover:bg-gray-100 hover:text-gray-600 focus:ring-2 focus:ring-blue-500/40 focus:outline-hidden dark:text-gray-500 dark:hover:bg-gray-700 dark:hover:text-gray-300"
 						@click="close"
 					>
 						<CloseIcon aria-hidden="true" class="size-3" />
@@ -148,7 +148,7 @@ useDismissable({
 
 					<button
 						type="button"
-						class="mt-4 cursor-pointer rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-all duration-300 hover:bg-blue-700 focus:ring-4 focus:ring-blue-500/10 focus:outline-none dark:bg-blue-500 dark:text-gray-300 dark:hover:bg-blue-400"
+						class="mt-4 cursor-pointer rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors duration-300 hover:bg-blue-700 focus:ring-4 focus:ring-blue-500/10 focus:outline-hidden dark:bg-blue-500 dark:text-gray-300 dark:hover:bg-blue-400"
 						@click="isRevealed = true"
 					>
 						Show forms
